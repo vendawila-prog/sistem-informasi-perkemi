@@ -1,0 +1,28 @@
+# virtual environment
+.venv/
+venv/
+Venv/
+__pycache__/
+*.pyc
+
+# database dan data pengguna
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backup/
+uploads/
+
+# rahasia
+.env
+.env.*
+
+# frontend
+node_modules/
+dist/
+# cadangan
+_backup*/
+PERSYARATAN.doc
+backend/perkemi
